@@ -1,0 +1,14 @@
+{
+  "name": "assignment1-alimzhan",
+  "version": "1.0.0",
+  "description": "Pure Node.js JSON API - Assignment 1 (Web Technologies 2)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Adil Alimzhan",
+  "license": "ISC",
+  "dependencies": {}
+}

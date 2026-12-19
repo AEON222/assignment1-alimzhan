@@ -22,4 +22,4 @@ async function writeAll(records) {
   await fs.writeFile(DATA_FILE, JSON.stringify(records, null, 2) + '\n', 'utf8');
 }
 
-module.exports = { ensureDataFile, readAll, writeAll };
+module.exports = { readAll, writeAll };

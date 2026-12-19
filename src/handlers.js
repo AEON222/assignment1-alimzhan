@@ -1,7 +1,7 @@
 const { randomUUID } = require('crypto');
 const { readAll, writeAll } = require('./storage');
 const { validateTask, pickTaskFields } = require('./validate');
-const { HttpError, sendJson, sendNoContent, parseBody } = require('./utils');
+const { HttpError, sendJson, parseBody } = require('./utils');
 
 const BASE_PATH = '/api/tasks';
 
@@ -15,7 +15,6 @@ function getInfo(req, res) {
       endpoints: [
         'GET /',
         `GET ${BASE_PATH}`,
-        `GET ${BASE_PATH}?status=<todo|in-progress|done>`,
         `GET ${BASE_PATH}/:id`,
         `POST ${BASE_PATH}`,
         `PUT ${BASE_PATH}/:id`,
@@ -107,7 +106,7 @@ async function deleteTask(req, res, { params }) {
   }
   tasks.splice(index, 1);
   await writeAll(tasks);
-  sendNoContent(res);
+  res.writeHead(204).end();
 }
 
 module.exports = {

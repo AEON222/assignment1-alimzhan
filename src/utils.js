@@ -13,11 +13,6 @@ function sendJson(res, status, payload, headers = {}) {
   res.end(JSON.stringify(payload));
 }
 
-function sendNoContent(res) {
-  res.writeHead(204);
-  res.end();
-}
-
 function sendError(res, status, message, details, headers = {}) {
   const error = { status, message };
   if (details) {
@@ -51,4 +46,4 @@ async function parseBody(req) {
   return body;
 }
 
-module.exports = { HttpError, sendJson, sendNoContent, sendError, parseBody };
+module.exports = { HttpError, sendJson, sendError, parseBody };

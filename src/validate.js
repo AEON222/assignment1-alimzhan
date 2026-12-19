@@ -38,10 +38,6 @@ function validateTask(body, { partial = false } = {}) {
     }
   }
 
-  if (partial && FIELDS.every((field) => body[field] === undefined)) {
-    errors.push(`at least one of these fields is required: ${FIELDS.join(', ')}`);
-  }
-
   return errors;
 }
 

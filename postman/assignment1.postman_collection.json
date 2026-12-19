@@ -22,7 +22,7 @@
           }
         },
         {
-          "name": "GET all tasks",
+          "name": "GET all tasks (optional ?status= filter)",
           "request": {
             "method": "GET",
             "header": [],
@@ -34,29 +34,6 @@
               "path": [
                 "api",
                 "tasks"
-              ]
-            }
-          }
-        },
-        {
-          "name": "GET tasks filtered by status",
-          "request": {
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "{{baseUrl}}/api/tasks?status=todo",
-              "host": [
-                "{{baseUrl}}"
-              ],
-              "path": [
-                "api",
-                "tasks"
-              ],
-              "query": [
-                {
-                  "key": "status",
-                  "value": "todo"
-                }
               ]
             }
           }

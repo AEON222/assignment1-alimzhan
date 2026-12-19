@@ -1,0 +1,45 @@
+[
+  {
+    "id": "e51fbf35-a187-4ef2-a357-7f11993111d2",
+    "title": "Set up Node.js project",
+    "description": "Create package.json, .gitignore and the src folder",
+    "status": "done",
+    "dueDate": "2026-12-18",
+    "createdAt": "2026-12-18T09:00:00.000Z",
+    "updatedAt": "2026-12-18T10:30:00.000Z"
+  },
+  {
+    "id": "73fa239b-4e1b-448e-bfdf-7e9718099d32",
+    "title": "Write the HTTP server and router",
+    "description": "Use the built-in http module and match method + path",
+    "status": "done",
+    "dueDate": "2026-12-19",
+    "createdAt": "2026-12-18T11:00:00.000Z",
+    "updatedAt": "2026-12-19T08:00:00.000Z"
+  },
+  {
+    "id": "0a013585-e75e-4a8c-b663-cdad16173ce0",
+    "title": "Test all endpoints in Postman",
+    "description": "7 endpoints and 4 error cases",
+    "status": "in-progress",
+    "dueDate": "2026-12-21",
+    "createdAt": "2026-12-19T04:00:00.000Z",
+    "updatedAt": "2026-12-19T04:00:00.000Z"
+  },
+  {
+    "id": "40ebe142-12f2-4308-994b-afbe4a1179aa",
+    "title": "Prepare for the defense",
+    "description": "Revise the event loop and the request-response cycle",
+    "status": "todo",
+    "dueDate": "2026-12-25",
+    "createdAt": "2026-12-19T04:10:00.000Z",
+    "updatedAt": "2026-12-19T04:10:00.000Z"
+  },
+  {
+    "id": "a456234d-8fe5-4e31-b99b-4dfc9e8e3567",
+    "title": "Buy groceries",
+    "status": "todo",
+    "createdAt": "2026-12-19T04:20:00.000Z",
+    "updatedAt": "2026-12-19T04:20:00.000Z"
+  }
+]
